@@ -56,6 +56,9 @@ compiles against the game's own DLLs.
    (`-c Release`) also makes `SongRequestNotifier/bin/Release/SongRequestNotifier-<version>.zip`
    for GitHub Releases.
 
+# Disclaimer
+This project was made with the assistance of AI.
+
 ## License
 
 [MIT](LICENSE)
