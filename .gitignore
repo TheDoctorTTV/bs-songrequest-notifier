@@ -1,0 +1,31 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.zip
+
+# Local game path / per-user project settings
+LocalBuild.props
+*.csproj.user
+*.user
+*.suo
+*.userprefs
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+packages/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code session files
+.claude/

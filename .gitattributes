@@ -1,0 +1,14 @@
+* text=auto
+
+*.cs      text eol=crlf
+*.csproj  text eol=crlf
+*.sln     text eol=crlf
+*.bsml    text eol=crlf
+*.json    text eol=lf
+*.md      text eol=lf
+
+*.dll binary
+*.png binary
+*.ogg binary
+*.mp3 binary
+*.wav binary

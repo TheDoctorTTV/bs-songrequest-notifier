@@ -1,0 +1,6 @@
+<Project>
+  <!-- Copy this file to LocalBuild.props and set your Beat Saber folder. -->
+  <PropertyGroup>
+    <BeatSaberDir>C:\Program Files (x86)\Steam\steamapps\common\Beat Saber</BeatSaberDir>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,26 @@
+<vertical child-control-height='false' child-expand-height='false' spacing='1' pad-top='2' pad-left='3' pad-right='3'
+          xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
+          xsi:noNamespaceSchemaLocation='https://raw.githubusercontent.com/monkeymanboy/BSML-Docs/gh-pages/BSMLSchema.xsd'>
+
+  <!-- Changes save automatically 0.5 s after the last one; the page reloads from the config each time it opens. -->
+
+  <dropdown-list-setting id='sound-dropdown' text='Sound' value='sound' choices='sound-choices'
+                         formatter='format-sound' apply-on-change='true' interactable='~sound-interactable'
+                         hover-hint='Off, the built-in chime, or a file from UserData/SongRequestNotifier/Sounds (.mp3, .ogg, .wav)' />
+
+  <toggle-setting text='Randomize' value='randomize' apply-on-change='true' interactable='~others-interactable'
+                  hover-hint='Play a random file from the Sounds folder each time' />
+
+  <list-setting text='Play' value='play-mode' choices='play-mode-choices' apply-on-change='true' interactable='~others-interactable'
+                hover-hint='Menus only: requests during a map play once you are back in the menu' />
+
+  <slider-setting text='Volume' value='volume' min='0' max='100' increment='5' integer-only='true'
+                  apply-on-change='true' formatter='format-percent' interactable='~others-interactable' />
+
+  <horizontal child-expand-width='true' spacing='2' pad-top='2'>
+    <button text='Test sound' on-click='test-sound' interactable='~others-interactable' hover-hint='Plays the sound and volume shown here' />
+    <button text='Rescan folder' on-click='rescan' hover-hint='Reload the files in the Sounds folder' />
+  </horizontal>
+
+  <text text='~status-text' font-size='3' align='Center' italics='true' />
+</vertical>
