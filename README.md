@@ -1,9 +1,7 @@
 # Song Request Notifier
 
-A Beat Saber (PC) mod that plays a sound in-game whenever a song is added to the
+A Beat Saber mod that plays a sound in-game whenever a song is added to the
 [BeatSaberPlus](https://github.com/hardcpp/BeatSaberPlus) Chat Request queue.
-
-> **Status:** early development (0.1.0), not yet tested in-game. See [PLAN.md](PLAN.md) for the design.
 
 ## Features
 
